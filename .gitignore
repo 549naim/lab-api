@@ -1,0 +1,78 @@
+# -------------------------------
+# Node.js / npm / Yarn / pnpm
+# -------------------------------
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.pnpm-debug.log
+package-lock.json    # ← keep only if you want to lock versions strictly
+# yarn.lock          # ← uncomment if you're using Yarn
+# pnpm-lock.yaml     # ← uncomment if you're using pnpm
+
+# -------------------------------
+# Build / dist / output folders
+# -------------------------------
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+
+# -------------------------------
+# Environment & secrets
+# -------------------------------
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# -------------------------------
+# Logs & temporary files
+# -------------------------------
+*.log
+logs/
+*.log.*
+npm-debug.log.*
+lerna-debug.log
+
+# -------------------------------
+# Editor & OS generated files
+# -------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.#*
+*.sublime-project
+*.sublime-workspace
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------------
+# Your project-specific files
+# -------------------------------
+uploads/             # ← if you don't want to commit uploaded files
+*.bak
+*.backup
+*.tmp
+temp/
+tmp/
+
+# -------------------------------
+# Testing artifacts
+# -------------------------------
+test-results/
+mochawesome-report/
+cypress/videos/
+cypress/screenshots/
+
+# -------------------------------
+# Optional: keep these if useful
+# -------------------------------
+# .env.example         # ← usually you DO commit this (example template)
+# README.md
+# docs/
